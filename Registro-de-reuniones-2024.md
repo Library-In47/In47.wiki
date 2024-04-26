@@ -2,3 +2,13 @@
 
 * 18/04/2024: Fork del proyecto anterior. Creación de la Wiki y tablero. Reorganización de carpetas del proyecto. Abrimos el debate a postular mejoras para la APP web y mobile.
 * 23/04/2024: Relevamiento general de la página web. Revisión de los reportes de errores. Puesta a punto del front end y back end para futuras implementaciones.
+
+## Retrospectiva del sprint
+_¿Que hicimos bien?_ Resolvimos rápidamente la idea del proyecto final. Definimos las directivas generales para implementar las mejoras necesarias.
+
+_¿Que podemos mejorar?_ La coordinación general para reuniones grupales importantes para organizar las tareas de cada integrante del equipo.
+
+_¿Que pone en riesgo nuestro proyecto?_ El escaso tiempo de cursado dispuesto para desarrollar el proyecto.
+
+### Plan de mejora
+Decidimos avanzar en mejoras sobre la página web y la aplicación móvil que posibiliten la comunicación entre ambas. Siguiendo éste lineamiento analizamos cada proyecto individualmente definiendo de que manera van a complementarse. 
