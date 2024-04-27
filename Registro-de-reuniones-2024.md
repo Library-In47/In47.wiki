@@ -12,4 +12,4 @@ _¿Que podemos mejorar?_ La coordinación general para reuniones grupales import
 _¿Que pone en riesgo nuestro proyecto?_ El escaso tiempo de cursado dispuesto para desarrollar el proyecto.
 
 ### Plan de mejora
-Decidimos avanzar en mejoras sobre la página web y la aplicación móvil que posibiliten la comunicación entre ambas. Siguiendo éste lineamiento analizamos cada proyecto individualmente definiendo de que manera van a complementarse. 
+Decidimos avanzar en mejoras sobre la página web y la aplicación móvil que posibiliten la comunicación entre ambas. Siguiendo éste lineamiento analizamos cada proyecto individualmente definiendo de que manera van a complementarse. A su vez, planteamos estas mejoras en la documentación correspondiente.
