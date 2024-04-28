@@ -3,7 +3,9 @@
 * 18/04/2024: Fork del proyecto anterior. Creación de la Wiki y tablero. Reorganización de carpetas del proyecto. Abrimos el debate a postular mejoras para la APP web y mobile.
 * 23/04/2024: Relevamiento general de la página web. Revisión de los reportes de errores. Puesta a punto del front end y back end para futuras implementaciones.
 * 27/04/2024: Cierre de Sprint 0. Reunión de todos los integrantes definiendo la documentación y requerimientos a implementar en el proyecto.
-> establecimos un sistema de labels para diferencias aquellas que son de la app mobile y aquellas que son del portal web
+  > Establecimos un sistema de labels para diferenciar aquellas que son de la app mobile y aquellas que son del portal web.
+  > Tambien agregamos un label de BUG para reparar los errores que encontramos.
+  > Definimos la manera de vincular la aplicacion con la web, mediante el uso de un QR para descargar el APK y mediante un link desde la activity de Contacto
 
 ## Retrospectiva del sprint
 _¿Que hicimos bien?_ Resolvimos rápidamente la idea del proyecto final. Definimos las directivas generales para implementar las mejoras necesarias.
