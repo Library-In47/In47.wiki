@@ -16,3 +16,22 @@ _¿Que pone en riesgo nuestro proyecto?_ El escaso tiempo de cursado dispuesto p
 
 ### Plan de mejora
 Decidimos avanzar en mejoras sobre la página web y la aplicación móvil que posibiliten la comunicación entre ambas. Siguiendo éste lineamiento analizamos cada proyecto individualmente definiendo de que manera van a complementarse. A su vez, planteamos estas mejoras en la documentación correspondiente.
+
+# Sprint 1
+
+* 29/04/2024: Nos reunimos a evaluar las rubricas para el Sprint 1, evaluar que tenemos, que no y que es lo que hay que mejorar. Distribuimos tareas. La compañera Fiorella Melgarejo nos comento de su inconveniente con la computadora. (La personal no funciona bien y alterna con una computadora laboral en su horario de trabajo).
+* 03/05/2024: Revisamos los formularios para comprobar las validaciones, conversamos sobre los componentes, en caso de querer modificar alguno, de que manera hacerlo y si faltaba alguno, realizarlo.
+* 08/05/2024: Terminar de avanzar por completo con las mejoras propuestas durante las reuniones sobre la página web, como tener la misma paleta de colores que en la app, que este todo funcional.
+* 13/05/2024: Cierre del Sprint 1. Reunión de todos los integrantes del grupo, corroborando el cumplimiento de las rubricas propuestas para el cierre del sprint 1, y evaluando pasos a seguir para la Review del dia de mañana. 
+
+## Retrospectiva del sprint
+_¿Que hicimos bien?_ Logramos ponernos de acuerdo la mayoría para las reuniones grupales y asi organizar mejor nuestro tiempo y tareas a resolver individualmente. 
+
+_¿Que podemos mejorar?_ Asegurarse de que todos los participantes revisen el trabajo completado antes de la reunión, muchas veces por cuestiones de tiempo o de material (por ejemplo a la compañera Fiorella Melgarejo no le funciona al 100% la computadora por lo que esta alternando entre la del trabajo y la personal) no todos llegamos a las reuniones con los cambios realizados por el compañero.
+
+_¿Que pone en riesgo nuestro proyecto?_ El no tener las mismas condiciones de trabajo el grupo entero.
+
+### Plan de mejora
+Continuar con la mejora de la funcionalidad, rendimiento y experiencia de usuario de la página web. Mejorar la velocidad de carga y la eficiencia de la página web. Mejorar la navegabilidad y usabilidad de la página web. Aumentar la seguridad de la página web para proteger datos y usuarios.
+
+
