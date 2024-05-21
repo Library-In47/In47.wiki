@@ -34,4 +34,8 @@ _¿Que pone en riesgo nuestro proyecto?_ El no tener las mismas condiciones de t
 ### Plan de mejora
 Continuar con la mejora de la funcionalidad, rendimiento y experiencia de usuario de la página web. Mejorar la velocidad de carga y la eficiencia de la página web. Mejorar la navegabilidad y usabilidad de la página web. Aumentar la seguridad de la página web para proteger datos y usuarios.
 
+# Sprint 2:
+
+* 20/05/2024: Analizamos las devoluciones de los profesores para con nosotros y otros grupos, a partir de ahí, anotamos observaciones para mejorar. Revisamos las consignas del Sprint 1 y pasamos en limpio las tareas que restan para el Sprint 2.
+
 
