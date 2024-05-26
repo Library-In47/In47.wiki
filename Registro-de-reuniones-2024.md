@@ -19,7 +19,7 @@ Decidimos avanzar en mejoras sobre la página web y la aplicación móvil que po
 
 # Sprint 1
 
-* 29/04/2024: Nos reunimos a evaluar las rubricas para el Sprint 1, evaluar que tenemos, que no y que es lo que hay que mejorar. Distribuimos tareas. La compañera Fiorella Melgarejo nos comento de su inconveniente con la computadora. (La personal no funciona bien y alterna con una computadora laboral en su horario de trabajo).
+* 29/04/2024: Nos reunimos a evaluar las rubricas para el Sprint 1, evaluar que tenemos, que no y que es lo que hay que mejorar. Distribuimos tareas y analizamos las problemáticas venideras.
 * 03/05/2024: Revisamos los formularios para comprobar las validaciones, conversamos sobre los componentes, en caso de querer modificar alguno, de que manera hacerlo y si faltaba alguno, realizarlo.
 * 08/05/2024: Terminar de avanzar por completo con las mejoras propuestas durante las reuniones sobre la página web, como tener la misma paleta de colores que en la app, que este todo funcional.
 * 13/05/2024: Cierre del Sprint 1. Reunión de todos los integrantes del grupo, corroborando el cumplimiento de las rubricas propuestas para el cierre del sprint 1, y evaluando pasos a seguir para la Review del dia de mañana. 
@@ -37,5 +37,6 @@ Continuar con la mejora de la funcionalidad, rendimiento y experiencia de usuari
 # Sprint 2:
 
 * 20/05/2024: Analizamos las devoluciones de los profesores para con nosotros y otros grupos, a partir de ahí, anotamos observaciones para mejorar. Revisamos las consignas del Sprint 1 y pasamos en limpio las tareas que restan para el Sprint 2.
+* 26/05/2024: Abordamos la entrega parcial del módulo Tecnología y desarrollo para analizar posibles mejoras a la aplicación. Trabajamos en las tareas restantes para finalizar el Sprint.
 
 
