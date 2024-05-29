@@ -38,5 +38,5 @@ Continuar con la mejora de la funcionalidad, rendimiento y experiencia de usuari
 
 * 20/05/2024: Analizamos las devoluciones de los profesores para con nosotros y otros grupos, a partir de ahí, anotamos observaciones para mejorar. Revisamos las consignas del Sprint 1 y pasamos en limpio las tareas que restan para la siguiente entrega.
 * 26/05/2024: Abordamos la entrega parcial del módulo Tecnología y desarrollo para analizar posibles mejoras a la aplicación. Trabajamos en las tareas restantes para finalizar el Sprint.
-
+* 28/05/2024: Definimos las mejoras a implementar respecto a las rúbricas del Sprint. Dividimos tareas en base a lo planteado.
 
