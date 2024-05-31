@@ -6,6 +6,12 @@ El objetivo es testear la funcionalidad de registro y login de usuarios en la ap
 #### Entorno de Pruebas
 Utilizamos el emulador de android studio, con el dispositivo Pixel 3.  
 
+#### Tipos de Pruebas Manuales Realizadas
+* Testing de campos obligatorios
+* Testing de validaciones de campos (cantidad de caracteres, formato de email)
+* Validación de contraseñas
+* Verificación de resultado y mensaje esperado.
+
 #### Escenarios de Prueba 1 - **Registro**
 
 | Número | Escenario                              | Acción                                                                                           | Resultado Esperado                                             | Mensaje de Error                                 |
