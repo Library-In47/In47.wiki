@@ -1,12 +1,12 @@
-# Registro
+# Registro y login
 
 #### Descripción General
-El objetivo es testear la funcionalidad de registro de usuarios en la aplicación móvil. Se realizaron pruebas manuales para asegurarse de que todos los campos de entrada funcionan correctamente y que las validaciones se ejecutan como se espera.
+El objetivo es testear la funcionalidad de registro y login de usuarios en la aplicación móvil. Se realizaron pruebas manuales para asegurarse de que todos los campos de entrada funcionan correctamente y que las validaciones se ejecutan como se espera.
 
 #### Entorno de Pruebas
 Utilizamos el emulador de android studio, con el dispositivo Pixel 3.  
 
-#### Escenarios de Prueba
+#### Escenarios de Prueba 1 - **Registro**
 
 | Número | Escenario                              | Acción                                                                                           | Resultado Esperado                                             | Mensaje de Error                                 |
 |--------|----------------------------------------|--------------------------------------------------------------------------------------------------|----------------------------------------------------------------|--------------------------------------------------|
@@ -26,4 +26,15 @@ Utilizamos el emulador de android studio, con el dispositivo Pixel 3.
 
 ***
 
-# Login
+
+
+#### Escenarios de Prueba 2 - **Login**
+
+| Número | Escenario                              | Acción                                                                                           | Resultado Esperado                                             | Mensaje de Error                                                |
+|--------|----------------------------------------|--------------------------------------------------------------------------------------------------|----------------------------------------------------------------|-----------------------------------------------------------------|
+| 1      | Email vacío                            | Dejar el campo Email vacío y presionar Entrar                                                    | Muestra mensaje de error                                       | Por favor, ingresa tu correo electrónico.                       |
+| 2      | Email inválido                         | Ingresar "juan@doe" en el campo Email                                                            | Muestra mensaje de error                                       | Por favor, ingresa un correo electrónico válido.                |
+| 3      | Email válido                           | Ingresar "juan.doe@example.com" en el campo Email                                                | Acepta el email sin errores                                    | -                                                               |
+| 4      | Contraseña vacía                       | Dejar el campo Contraseña vacío y presionar Entrar                                               | Muestra mensaje de error                                       | Por favor, ingresa tu contraseña.                               |
+| 5      | Contraseña incorrecta                  | Ingresar una contraseña incorrecta para un email registrado                                      | Muestra mensaje de error                                       | Error, verifique los datos de inicio de sesión y vuelva a intentarlo |
+| 6      | Email y contraseña válidos             | Ingresar un email y contraseña válidos y presionar Entrar                                        | Redirige a la pantalla principal sin errores                   | -                                                               |
