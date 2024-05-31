@@ -6,6 +6,6 @@ Integrantes: Juan Manuel Sanchez Fin (Product owner), Andrea Inés Reyna (Scrum 
 _Somos un grupo de estudiantes de la Tecnicatura en Desarrollo Web y Aplicaciones Digitales del Instituto Superior Politécnico de Córdoba._
 
 * [Registro de reuniones](https://github.com/Library-In47/In47/wiki/Registro-de-reuniones-2024)
-* [Documentación](en proceso)
-* [Perspectiva del producto](en proceso)
+* [Documentación](https://github.com/Library-In47/In47/tree/main/documentacion)
+* [Testing manual MOBILE](https://github.com/Library-In47/In47/wiki/Testing-manual-%E2%80%90-Mobile)
 
