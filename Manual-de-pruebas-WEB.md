@@ -1,17 +1,20 @@
-Casos de Prueba de Funcionalidad - Página de Inicio
-Descripción General
-La página de inicio del sitio web es la primera página que ven los usuarios al acceder al sitio. Esta sección documenta los casos de prueba de funcionalidad específicos para la página de inicio.
+# Casos de Prueba de Funcionalidad - Página de Inicio
 
-Casos de Prueba
-Caso de Prueba 1: Carga de la Página de Inicio
-Descripción: Verificar que la página de inicio se cargue correctamente y sin errores.
+#### Descripción General
+La página de inicio (HOME) de nuestro sitio web es la primera página que ven los usuarios al acceder al sitio. En esta sección documentaré los casos de prueba de funcionalidad específicos para la página de inicio.
+
+# Casos de Prueba
+#### Caso de Prueba 1: Carga de la Página de Inicio
+#### Descripción: Verificar que la página de inicio se cargue correctamente y sin errores.
 
 Pasos:
 
-Abrir el navegador web.
-Ingresar la URL del sitio web.
-Observar que la página de inicio se cargue completamente.
-Resultado Esperado: La página de inicio se carga sin errores y muestra todos los elementos correctamente (encabezado, menú de navegación, imágenes, texto, etc.).
+* Abrir el navegador web.
+* Ingresar la URL del sitio web.
+* Observar que la página de inicio se cargue completamente.
+
+#### Resultado Esperado: La página de inicio se carga sin errores y muestra todos los elementos correctamente (encabezado, menú de navegación, imágenes, texto, etc.).
+
 
 Caso de Prueba 2: Verificación de Enlaces
 Descripción: Verificar que todos los enlaces de la página de inicio funcionen correctamente.
