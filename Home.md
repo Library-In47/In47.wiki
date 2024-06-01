@@ -8,5 +8,5 @@ _Somos un grupo de estudiantes de la Tecnicatura en Desarrollo Web y Aplicacione
 * [Registro de reuniones](https://github.com/Library-In47/In47/wiki/Registro-de-reuniones-2024)
 * [Documentación](https://github.com/Library-In47/In47/tree/main/documentacion)
 * [Testing manual MOBILE](https://github.com/Library-In47/In47/wiki/Testing-manual-%E2%80%90-Mobile)
-* [Testing manual WEB](https://github.com/Library-In47/In47/wiki/Manual-de-pruebas-WEB)
+* [Testing manual WEB](https://github.com/Library-In47/In47/wiki/Testing-manual-%E2%80%90-WEB)
 
