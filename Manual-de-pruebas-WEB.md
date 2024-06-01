@@ -65,4 +65,86 @@ Pasos:
 
 #### Resultado Esperado: El producto se elimina del carrito y se actualiza el contenido del carrito.
 
+# Casos de Prueba de Funcionalidad - Proceso de Pago
+#### Descripción General
+El proceso de pago es una parte crítica de cualquier sitio web de comercio. En esta sección documentaré los casos de prueba de funcionalidad específicos para el proceso de pago.
+
+# Casos de Prueba
+#### Caso de Prueba 1: Selección de Productos para Comprar
+#### Descripción: Verificar que los usuarios puedan seleccionar productos para comprar durante el proceso de pago.
+
+Pasos:
+
+* Agregar productos al carrito de compras.
+* Iniciar el proceso de pago.
+* Verificar que se muestren todos los productos seleccionados en la página de resumen de la orden.
+
+#### Resultado Esperado: Todos los productos seleccionados se muestran correctamente en la página de resumen de la orden.
+
+#### Caso de Prueba 2: Proceso de Pago Paso a Paso
+####Descripción: Verificar que los usuarios puedan completar el proceso de pago paso a paso.
+
+Pasos:
+
+* Iniciar el proceso de pago desde el carrito.
+* Ingresar la información de envío y facturación.
+* Seleccionar el método de pago y completar los detalles.
+* Revisar y confirmar la orden.
+
+#### Resultado Esperado: El usuario puede completar cada paso del proceso de pago sin problemas y recibe una confirmación de la orden.
+
+#### Caso de Prueba 3: Gestión de Métodos de Pago
+#### Descripción: Verificar que los usuarios puedan agregar, editar y eliminar métodos de pago durante el proceso de pago.
+
+Pasos:
+
+* Navegar a la sección de métodos de pago.
+* Agregar un nuevo método de pago.
+* Editar los detalles de un método de pago existente.
+* Eliminar un método de pago existente.
+
+#### Resultado Esperado: Los usuarios pueden gestionar sus métodos de pago de manera efectiva y los cambios se reflejan correctamente en el proceso de pago.
+
+# Casos de Prueba de Funcionalidad - Panel de Administración
+#### Descripción General
+El panel de administración es una parte del sitio web que permite a los administradores gestionar contenido, usuarios y configuraciones. En esta sección documentaré los casos de prueba de funcionalidad específicos para el panel de administración.
+
+# Casos de Prueba
+#### Caso de Prueba 1: Inicio de Sesión en el Panel de Administración
+#### Descripción: Verificar que los administradores puedan iniciar sesión en el panel de administración.
+
+Pasos:
+
+* Acceder a la página de inicio de sesión del panel de administración.
+* Ingresar las credenciales de administrador (nombre de usuario y contraseña).
+* Iniciar sesión en el panel de administración.
+
+#### Resultado Esperado: Los administradores pueden iniciar sesión correctamente en el panel de administración.
+
+#### Caso de Prueba 2: Gestión de Usuarios
+#### Descripción: Verificar que los administradores puedan gestionar usuarios en el panel de administración.
+
+Pasos:
+
+* Acceder a la sección de gestión de usuarios.
+* Agregar un nuevo usuario.
+* Editar los detalles de un usuario existente.
+* Eliminar un usuario existente.
+
+#### Resultado Esperado: Los administradores pueden gestionar usuarios de manera efectiva y los cambios se reflejan correctamente en el sistema.
+
+#### Caso de Prueba 3: Publicación de Contenido
+#### Descripción: Verificar que los administradores puedan publicar contenido en el sitio web a través del panel de administración.
+
+Pasos:
+
+* Acceder a la sección de gestión de contenido.
+* Crear una nueva publicación o página.
+* Editar una publicación o página existente.
+* Eliminar una publicación o página existente.
+
+#### Resultado Esperado: Los administradores pueden crear, editar y eliminar contenido de manera efectiva y los cambios se reflejan correctamente en el sitio web.
+
+
+
 
