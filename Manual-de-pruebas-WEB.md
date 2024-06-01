@@ -1,16 +1,15 @@
-# Registro y login
+Registro y Login en la Web
+Descripción General
+El objetivo es testear la funcionalidad de registro y login de usuarios en la aplicación web. Se realizarán pruebas manuales para asegurarse de que todos los campos de entrada funcionan correctamente y que las validaciones se ejecutan como se espera.
 
-#### Descripción General
-El objetivo es testear la funcionalidad de registro y login de usuarios en la aplicación móvil. Se realizaron pruebas manuales para asegurarse de que todos los campos de entrada funcionan correctamente y que las validaciones se ejecutan como se espera.
+Entorno de Pruebas
+Utilizamos Google Chrome como navegador principal en un entorno de desarrollo local.
 
-#### Entorno de Pruebas
-Utilizamos el emulador de android studio, con el dispositivo Pixel 3.  
-
-#### Tipos de Pruebas Manuales Realizadas
-* Testing de campos obligatorios
-* Testing de validaciones de campos (cantidad de caracteres, formato de email)
-* Validación de contraseñas
-* Verificación de resultado y mensaje esperado.
+Tipos de Pruebas Manuales Realizadas
+Testing de campos obligatorios.
+Testing de validaciones de campos (cantidad de caracteres, formato de email).
+Validación de contraseñas.
+Verificación de resultado y mensaje esperado.
 
 #### Escenarios de Prueba 1 - **Registro**
 
