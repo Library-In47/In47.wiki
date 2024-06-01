@@ -27,6 +27,7 @@ Utilizamos un navegador web cualquiera, preferentemente Chrome o Edge.
 | 2      | Actualizar Cantidad de Productos en el Carrito | Navegar al carrito de compras. Modificar la cantidad de un producto en el carrito. Verificar que la cantidad se actualice correctamente. | La cantidad de productos se actualiza. El precio total se recalcula correctamente. | NC |
 | 3      | Eliminar Producto del Carrito | Navegar al carrito de compras. Eliminar un producto del carrito haciendo clic en el botón de eliminar. Verificar que el producto se elimine correctamente del carrito. | El producto se elimina y se actualiza el contenido del carrito. | NC |
 | 4      | Proceso de Pago | Iniciar el proceso de pago. Verificar que se muestren todos los productos seleccionados en el resumen de la orden. | Todos los productos seleccionados se muestran correctamente en la página de resumen de la orden. | NC |
+| 5      | Detalles del pago | Iniciar el proceso de pago desde el carrito. Ingresar la información de envío y facturación. Seleccionar el método de pago y completar los detalles. | Se realiza el proceso de pago sin problemas. Se recibe una confirmación de la orden. | NC |
 
 
 
@@ -35,29 +36,6 @@ Utilizamos un navegador web cualquiera, preferentemente Chrome o Edge.
 
 
 
-# Casos de Prueba
-#### Caso de Prueba 1: Selección de Productos para Comprar
-#### Descripción: Verificar que los usuarios puedan seleccionar productos para comprar durante el proceso de pago.
-
-Pasos:
-
-* Agregar productos al carrito de compras.
-* Iniciar el proceso de pago.
-* Verificar que se muestren todos los productos seleccionados en la página de resumen de la orden.
-
-#### Resultado Esperado: Todos los productos seleccionados se muestran correctamente en la página de resumen de la orden.
-
-#### Caso de Prueba 2: Proceso de Pago Paso a Paso
-####Descripción: Verificar que los usuarios puedan completar el proceso de pago paso a paso.
-
-Pasos:
-
-* Iniciar el proceso de pago desde el carrito.
-* Ingresar la información de envío y facturación.
-* Seleccionar el método de pago y completar los detalles.
-* Revisar y confirmar la orden.
-
-#### Resultado Esperado: El usuario puede completar cada paso del proceso de pago sin problemas y recibe una confirmación de la orden.
 
 #### Caso de Prueba 3: Gestión de Métodos de Pago
 #### Descripción: Verificar que los usuarios puedan agregar, editar y eliminar métodos de pago durante el proceso de pago.
