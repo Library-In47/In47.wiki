@@ -17,53 +17,18 @@ Utilizamos un navegador web cualquiera, preferentemente Chrome o Edge.
 | Número | Escenario                              | Acción                                                                                           | Resultado Esperado                                             | Mensaje de Error                                 |
 |--------|----------------------------------------|--------------------------------------------------------------------------------------------------|----------------------------------------------------------------|--------------------------------------------------|
 | 1      | Ingresar al sitio web      | Abrir el navegador web. Ingresar la URL del sitio web. Observar que la página de inicio se cargue completamente.                                                                 | El sitio se carga y visualiza correctamente                                      | NC |
+| 2      | Verificación de Enlaces                          | Navegar a la página de inicio. Hacer clic en cada enlace presente en la página.
+                                                              | Todos los enlaces conducen a las páginas correspondientes (páginas en proceso)                                  | NC |
+
+#### Escenarios de Prueba 2 - **Carrito de compras**
+
+| Número | Escenario                              | Acción                                                                                           | Resultado Esperado                                             | Mensaje de Error                                 |
+|--------|----------------------------------------|--------------------------------------------------------------------------------------------------|----------------------------------------------------------------|--------------------------------------------------|
+| 1      | Agregar Producto al Carrito                          | Navegar a la página de una sección o libro en particular. Hacer clic en el botón "Agregar al Carrito". Verificar que el producto se agregue al carrito correctamente.
+                                                              | El producto se agrega al carrito. El contador de artículos en el carrito se actualiza correctamente.                                  | NC |
 
 
 
-
-# Casos de Prueba
-#### Caso de Prueba 1: Carga de la Página de Inicio
-#### Descripción: Verificar que la página de inicio se cargue correctamente y sin errores.
-
-Pasos:
-
-* Abrir el navegador web.
-* Ingresar la URL del sitio web.
-* Observar que la página de inicio se cargue completamente.
-
-#### Resultado Esperado: La página de inicio se carga sin errores y muestra todos los elementos correctamente (encabezado, menú de navegación, imágenes, texto, etc.).
-https://drive.google.com/drive/folders/16AQz1wSy4XAIg_B81jemtruSYQa8aaTd
-
-
-#### Caso de Prueba 2: Verificación de Enlaces
-#### Descripción: Verificar que todos los enlaces de la página de inicio funcionen correctamente.
-
-Pasos:
-
-* Navegar a la página de inicio.
-* Hacer clic en cada enlace presente en la página.
-
-#### Resultado Esperado: Todos los enlaces conducen a las páginas correspondientes sin errores de enlace o página no encontrada. (FALTAN CREAR PAGINAS DE LAS SECCIONES ESPECIFICAS DE LOS LIBROS; POR ELLO CONDUCE A PÁGINAS VACIAS).
-
-https://drive.google.com/drive/folders/16AQz1wSy4XAIg_B81jemtruSYQa8aaTd
-
-
-
-# Casos de Prueba de Funcionalidad - Carrito de Compras
-#### Descripción General
-El carrito de compras es una parte crítica de la funcionalidad de nuestro sitio web de comercio de libros. En esta sección documentaré los casos de prueba de funcionalidad específicos para el carrito de compras.
-
-# Casos de Prueba
-#### Caso de Prueba 1: Agregar Producto al Carrito
-#### Descripción: Verificar que los usuarios puedan agregar productos al carrito de compras.
-
-Pasos:
-
-* Navegar a la página de una sección o libro en particular.
-* Hacer clic en el botón "Agregar al Carrito".
-* Verificar que el producto se agregue al carrito correctamente.
-
-#### Resultado Esperado: El producto se agrega al carrito y se muestra la confirmación. El contador de artículos en el carrito se actualiza correctamente.
 
 #### Caso de Prueba 2: Actualizar Cantidad de Productos en el Carrito
 #### Descripción: Verificar que los usuarios puedan actualizar la cantidad de productos en el carrito.
