@@ -18,7 +18,6 @@ Utilizamos un navegador web cualquiera, preferentemente Chrome o Edge.
 |--------|----------------------------------------|--------------------------------------------------------------------------------------------------|----------------------------------------------------------------|--------------------------------------------------|
 | 1      | Ingresar al sitio web      | Abrir el navegador web. Ingresar la URL del sitio web. Observar que la página de inicio se cargue completamente.                                                                 | El sitio se carga y visualiza correctamente                                      | NC |
 | 2      | Verificación de Enlaces                          | Navegar a la página de inicio. Hacer clic en cada enlace presente en la página. | Todos los enlaces conducen a las páginas correspondientes (páginas en proceso) | NC |
-| 3      | XXX                          | PASOS | RESULTADO ESPERADO | NC |
 
 #### Escenarios de Prueba 2 - **Carrito de compras**
 
