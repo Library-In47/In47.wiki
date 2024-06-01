@@ -109,6 +109,8 @@ Pasos:
 
 #### Resultado Esperado: Los usuarios pueden gestionar sus métodos de pago de manera efectiva y los cambios se reflejan correctamente en el proceso de pago.
 
+https://drive.google.com/drive/folders/16AQz1wSy4XAIg_B81jemtruSYQa8aaTd
+
 # Casos de Prueba de Funcionalidad - Panel de Administración
 #### Descripción General
 El panel de administración es una parte del sitio web que permite a los administradores gestionar contenido, usuarios y configuraciones. En esta sección documentaré los casos de prueba de funcionalidad específicos para el panel de administración.
