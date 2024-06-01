@@ -28,65 +28,12 @@ Utilizamos un navegador web cualquiera, preferentemente Chrome o Edge.
 | 3      | Eliminar Producto del Carrito | Navegar al carrito de compras. Eliminar un producto del carrito haciendo clic en el botón de eliminar. Verificar que el producto se elimine correctamente del carrito. | El producto se elimina y se actualiza el contenido del carrito. | NC |
 | 4      | Proceso de Pago | Iniciar el proceso de pago. Verificar que se muestren todos los productos seleccionados en el resumen de la orden. | Todos los productos seleccionados se muestran correctamente en la página de resumen de la orden. | NC |
 | 5      | Detalles del pago | Iniciar el proceso de pago desde el carrito. Ingresar la información de envío y facturación. Seleccionar el método de pago y completar los detalles. | Se realiza el proceso de pago sin problemas. Se recibe una confirmación de la orden. | NC |
+| 6      | Gestión de Métodos de Pago | Navegar a la sección métodos de pago. Agregar un nuevo método de pago. Editar los detalles de un método de pago existente. | Los usuarios pueden gestionar sus métodos de pago correctamente. | NC |
 
+#### Escenarios de Prueba 2 - **Panel administrador**
 
-
-
-
-
-
-
-
-#### Caso de Prueba 3: Gestión de Métodos de Pago
-#### Descripción: Verificar que los usuarios puedan agregar, editar y eliminar métodos de pago durante el proceso de pago.
-
-Pasos:
-
-* Navegar a la sección de métodos de pago.
-* Agregar un nuevo método de pago.
-* Editar los detalles de un método de pago existente.
-* Eliminar un método de pago existente.
-
-#### Resultado Esperado: Los usuarios pueden gestionar sus métodos de pago de manera efectiva y los cambios se reflejan correctamente en el proceso de pago.
-
-https://drive.google.com/drive/folders/16AQz1wSy4XAIg_B81jemtruSYQa8aaTd
-
-# Casos de Prueba de Funcionalidad - Panel de Administración
-#### Descripción General
-El panel de administración es una parte del sitio web que permite a los administradores gestionar contenido, usuarios y configuraciones. En esta sección documentaré los casos de prueba de funcionalidad específicos para el panel de administración.
-
-# Casos de Prueba
-#### Caso de Prueba 1: Inicio de Sesión en el Panel de Administración
-#### Descripción: Verificar que los administradores puedan iniciar sesión en el panel de administración.
-
-Pasos:
-
-* Acceder a la página de inicio de sesión del panel de administración.
-* Ingresar las credenciales de administrador (nombre de usuario y contraseña).
-* Iniciar sesión en el panel de administración.
-
-#### Resultado Esperado: Los administradores pueden iniciar sesión correctamente en el panel de administración.
-
-#### Caso de Prueba 2: Gestión de Usuarios
-#### Descripción: Verificar que los administradores puedan gestionar usuarios en el panel de administración.
-
-Pasos:
-
-* Acceder a la sección de gestión de usuarios.
-* Agregar un nuevo usuario.
-* Editar los detalles de un usuario existente.
-* Eliminar un usuario existente.
-
-#### Resultado Esperado: Los administradores pueden gestionar usuarios de manera efectiva y los cambios se reflejan correctamente en el sistema.
-
-#### Caso de Prueba 3: Publicación de Contenido
-#### Descripción: Verificar que los administradores puedan publicar contenido en el sitio web a través del panel de administración.
-
-Pasos:
-
-* Acceder a la sección de gestión de contenido.
-* Crear una nueva publicación o página.
-* Editar una publicación o página existente.
-* Eliminar una publicación o página existente.
-
-#### Resultado Esperado: Los administradores pueden crear, editar y eliminar contenido de manera efectiva y los cambios se reflejan correctamente en el sitio web.
+| Número | Escenario                              | Acción                                                                                           | Resultado Esperado                                             | Mensaje de Error                                 |
+|--------|----------------------------------------|--------------------------------------------------------------------------------------------------|----------------------------------------------------------------|--------------------------------------------------|
+| 1      | Panel de Administración                          | Acceder al panel de administración. Ingresar con las credenciales de administrador. Iniciar sesión. | Los administradores pueden iniciar sesión correctamente en el panel de administración. | NC |
+| 2      | Agregar usuarios                          | Acceder a la sección gestión de usuarios. Agregar un nuevo usuario.  | Los administradores pueden agregar usuarios correctamente en el sistema. | NC |
+| 3      | Publicación de Contenido                          | Acceder a la sección de gestión de contenido. Crear una nueva publicación o página. | Los administradores pueden crear contenido y se reflejan correctamente en el sitio web. | NC |
