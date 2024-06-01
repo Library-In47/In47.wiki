@@ -1,7 +1,25 @@
-# Casos de Prueba de Funcionalidad - Página de Inicio
+# Página de Inicio
 
 #### Descripción General
-La página de inicio (HOME) de nuestro sitio web es la primera página que ven los usuarios al acceder al sitio. En esta sección documentaré los casos de prueba de funcionalidad específicos para la página de inicio.
+El objetivo es testear el correcto funcionamiento de la primera página que ven los usuarios al acceder al sitio. Se realizaron los casos de prueba de funcionalidad específicos para la página de inicio.
+
+#### Entorno de Pruebas
+Utilizamos un navegador web cualquiera, preferentemente Chrome o Edge.
+
+#### Tipos de Pruebas Manuales Realizadas
+* Testing de carga de la Página de Inicio.
+* Validación de funcionalidades del carrito.
+* Testing de login de Administrador.
+* Verificación de funciones de admin.
+
+#### Escenarios de Prueba 1 - **Página de Inicio**
+
+| Número | Escenario                              | Acción                                                                                           | Resultado Esperado                                             | Mensaje de Error                                 |
+|--------|----------------------------------------|--------------------------------------------------------------------------------------------------|----------------------------------------------------------------|--------------------------------------------------|
+| 1      | Ingresar al sitio web      | Abrir el navegador web. Ingresar la URL del sitio web. Observar que la página de inicio se cargue completamente.                                                                 | El sitio se carga y visualiza correctamente                                      | NC |
+
+
+
 
 # Casos de Prueba
 #### Caso de Prueba 1: Carga de la Página de Inicio
