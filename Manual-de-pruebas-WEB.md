@@ -14,6 +14,7 @@ Pasos:
 * Observar que la página de inicio se cargue completamente.
 
 #### Resultado Esperado: La página de inicio se carga sin errores y muestra todos los elementos correctamente (encabezado, menú de navegación, imágenes, texto, etc.).
+https://drive.google.com/drive/folders/16AQz1wSy4XAIg_B81jemtruSYQa8aaTd
 
 
 #### Caso de Prueba 2: Verificación de Enlaces
@@ -24,7 +25,10 @@ Pasos:
 * Navegar a la página de inicio.
 * Hacer clic en cada enlace presente en la página.
 
-#### Resultado Esperado: Todos los enlaces conducen a las páginas correspondientes sin errores de enlace o página no encontrada.
+#### Resultado Esperado: Todos los enlaces conducen a las páginas correspondientes sin errores de enlace o página no encontrada. (FALTAN CREAR PAGINAS DE LAS SECCIONES ESPECIFICAS DE LOS LIBROS; POR ELLO CONDUCE A PÁGINAS VACIAS).
+
+https://drive.google.com/drive/folders/16AQz1wSy4XAIg_B81jemtruSYQa8aaTd
+
 
 
 # Casos de Prueba de Funcionalidad - Carrito de Compras
