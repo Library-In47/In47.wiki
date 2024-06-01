@@ -23,37 +23,17 @@ Utilizamos un navegador web cualquiera, preferentemente Chrome o Edge.
 
 | Número | Escenario                              | Acción                                                                                           | Resultado Esperado                                             | Mensaje de Error                                 |
 |--------|----------------------------------------|--------------------------------------------------------------------------------------------------|----------------------------------------------------------------|--------------------------------------------------|
-| 1      | Agregar Producto al Carrito                          | Navegar a la página de una sección o libro en particular. Hacer clic en el botón "Agregar al Carrito". Verificar que el producto se agregue al carrito correctamente.
-                                                              | El producto se agrega al carrito. El contador de artículos en el carrito se actualiza correctamente.                                  | NC |
+| 1      | Agregar Producto al Carrito                          | Navegar a la página de una sección o libro en particular. Hacer clic en el botón "Agregar al Carrito". Verificar que el producto se agregue al carrito correctamente. | El producto se agrega al carrito. El contador de artículos en el carrito se actualiza correctamente. | NC |
+| 2      | Actualizar Cantidad de Productos en el Carrito | Navegar al carrito de compras. Modificar la cantidad de un producto en el carrito. Verificar que la cantidad se actualice correctamente. | La cantidad de productos se actualiza. El precio total se recalcula correctamente. | NC |
+| 3      | Eliminar Producto del Carrito | Navegar al carrito de compras. Eliminar un producto del carrito haciendo clic en el botón de eliminar. Verificar que el producto se elimine correctamente del carrito. | El producto se elimina y se actualiza el contenido del carrito. | NC |
+| 4      | Proceso de Pago | Iniciar el proceso de pago. Verificar que se muestren todos los productos seleccionados en el resumen de la orden. | Todos los productos seleccionados se muestran correctamente en la página de resumen de la orden. | NC |
 
 
 
 
-#### Caso de Prueba 2: Actualizar Cantidad de Productos en el Carrito
-#### Descripción: Verificar que los usuarios puedan actualizar la cantidad de productos en el carrito.
 
-Pasos:
 
-* Navegar al carrito de compras.
-* Modificar la cantidad de un producto en el carrito.
-* Verificar que la cantidad se actualice correctamente.
 
-#### Resultado Esperado: La cantidad de productos en el carrito se actualiza según la entrada del usuario. El precio total se recalcula correctamente.
-
-#### Caso de Prueba 3: Eliminar Producto del Carrito
-#### Descripción: Verificar que los usuarios puedan eliminar productos del carrito de compras.
-
-Pasos:
-
-* Navegar al carrito de compras.
-* Eliminar un producto del carrito haciendo clic en el botón de eliminar.
-* Verificar que el producto se elimine correctamente del carrito.
-
-#### Resultado Esperado: El producto se elimina del carrito y se actualiza el contenido del carrito.
-
-# Casos de Prueba de Funcionalidad - Proceso de Pago
-#### Descripción General
-El proceso de pago es una parte crítica de cualquier sitio web de comercio. En esta sección documentaré los casos de prueba de funcionalidad específicos para el proceso de pago.
 
 # Casos de Prueba
 #### Caso de Prueba 1: Selección de Productos para Comprar
