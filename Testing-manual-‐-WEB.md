@@ -37,3 +37,11 @@ Utilizamos un navegador web cualquiera, preferentemente Chrome o Edge.
 | 1      | Panel de Administración                          | Acceder al panel de administración. Ingresar con las credenciales de administrador. Iniciar sesión. | Los administradores pueden iniciar sesión correctamente en el panel de administración. | NC |
 | 2      | Agregar usuarios                          | Acceder a la sección gestión de usuarios. Agregar un nuevo usuario.  | Los administradores pueden agregar usuarios correctamente en el sistema. | NC |
 | 3      | Publicación de Contenido                          | Acceder a la sección de gestión de contenido. Crear una nueva publicación o página. | Los administradores pueden crear contenido y se reflejan correctamente en el sitio web. | NC |
+
+
+#### Escenarios de Prueba 3 - **Buscador de libros**
+| Número | Escenario                              | Acción                                                                                           | Resultado Esperado                                             | Resultado                                 |
+|--------|----------------------------------------|--------------------------------------------------------------------------------------------------|----------------------------------------------------------------|--------------------------------------------------|
+| 1      | Búsqueda por Título       | Ingresar  "Cien años de soledad" en el buscador                                                                 | Muestra libros que coinciden con cuento                                       | Muestra el libro "Cien años de soledad" |
+| 2      | Búsqueda por Autor                          | Ingresar "Gabriel García Márquez" en el buscador                                                               | Muestra libros de el autor ingresador                                   | Muestra libros de "Gabriel García Márquez"           |
+| 3      | Búsqueda por ISBN     | Ingresar "9783140464079" en el buscador correspondiente al ISBN                                                                | Encontrar el libro "El principito"                                       | Muestra libro "El Principito" |
