@@ -27,9 +27,9 @@ Decidimos avanzar en mejoras sobre la página web y la aplicación móvil que po
 ## Retrospectiva del sprint
 _¿Que hicimos bien?_ Logramos ponernos de acuerdo la mayoría para las reuniones grupales y asi organizar mejor nuestro tiempo y tareas a resolver individualmente. 
 
-_¿Que podemos mejorar?_ Asegurarse de que todos los participantes revisen el trabajo completado antes de la reunión, muchas veces por cuestiones de tiempo o de material (por ejemplo a la compañera Fiorella Melgarejo no le funciona al 100% la computadora por lo que esta alternando entre la del trabajo y la personal) no todos llegamos a las reuniones con los cambios realizados por el compañero.
+_¿Que podemos mejorar?_ Asegurarse de que todos los participantes revisen el trabajo completado antes de la reunión, muchas veces por cuestiones de tiempo o de material no todos llegamos a las reuniones con los cambios realizados por el compañero.
 
-_¿Que pone en riesgo nuestro proyecto?_ El no tener las mismas condiciones de trabajo el grupo entero.
+_¿Que pone en riesgo nuestro proyecto?_ El no tener las mismas condiciones de trabajo el grupal.
 
 ### Plan de mejora
 Continuar con la mejora de la funcionalidad, rendimiento y experiencia de usuario de la página web. Mejorar la velocidad de carga y la eficiencia de la página web. Mejorar la navegabilidad y usabilidad de la página web. Aumentar la seguridad de la página web para proteger datos y usuarios.
@@ -39,4 +39,19 @@ Continuar con la mejora de la funcionalidad, rendimiento y experiencia de usuari
 * 20/05/2024: Analizamos las devoluciones de los profesores para con nosotros y otros grupos, a partir de ahí, anotamos observaciones para mejorar. Revisamos las consignas del Sprint 1 y pasamos en limpio las tareas que restan para la siguiente entrega.
 * 26/05/2024: Abordamos la entrega parcial del módulo Tecnología y desarrollo para analizar posibles mejoras a la aplicación. Trabajamos en las tareas restantes para finalizar el Sprint.
 * 28/05/2024: Definimos las mejoras a implementar respecto a las rúbricas del Sprint. Dividimos tareas en base a lo planteado.
+* 01/06/2024: Finalizamos detalles de la app mobile. Repasamos los bugs que se repararon y como impactaron en el mvp final. Completamos cada consigna para la entrega final del Sprint.
 
+## Retrospectiva del Sprint
+
+_¿Qué hicimos bien?_
+Logramos una gran eficiencia de trabajo en las reuniones grupales, lo que nos permitió organizar mejor nuestro tiempo y las tareas individuales. Además, pudimos analizar las devoluciones de los profesores y usar esa retroalimentación para mejorar nuestro trabajo.
+
+_¿Qué podemos mejorar?_
+Podríamos mejorar la coordinación a la hora de abordar tareas para ser más eficientes a la hora de priorizar. Algunas veces le hemos dado demasiado tiempo a tareas secundarias posponiendo las que son fundamentales.
+
+_¿Qué pone en riesgo nuestro proyecto?_
+La escalabilidad se vuelve muy compleja a la hora de intentar llevar el trabajo a un mercado real.
+
+### Plan de mejora
+
+Continuar mejorando la funcionalidad, el rendimiento y la experiencia de usuario de la página web. por ejemplo: Optimizar la navegabilidad y usabilidad, o pulir la parte estética.
