@@ -4,6 +4,92 @@
 Los Guards en Angular son interfaces que se encargan de dar o no dar acceso a rutas dependiendo de la autenticación del usuario.
 Actualmente, en nuestro sitio web, si no somos autenticados a través de los servicios correspondientes, la aplicación no nos dará acceso a la vista de "Mi cuenta", implementada en el path "/user", generando un redireccionamiento al formulario de login.
 
+Estos Guards se implementan mediante servicios que pueden activar o desactivar el acceso a ciertas rutas.
+
+En nuestro proyecto, se utilizaron Guards para proteger las rutas críticas de la siguiente manera:
+
+1. **Implementación de Guards**:
+   - Se creó un servicio de Guard que implementa la interfaz `CanActivate`. Esta interfaz define el método `canActivate`, el cual devuelve un valor booleano o un Observable/Promise que resuelve a un valor booleano.
+   - En el método `canActivate`, se verificó si el usuario está autenticado mediante un servicio de autenticación.
+
+
+   ```typescript
+   import { Injectable } from '@angular/core';
+   import { CanActivate, Router } from '@angular/router';
+   import { AuthService } from './auth.service';
+
+   @Injectable({
+     providedIn: 'root'
+   })
+   export class AuthGuard implements CanActivate {
+
+     constructor(private authService: AuthService, private router: Router) {}
+
+     canActivate(): boolean {
+       if (this.authService.isAuthenticated()) {
+         return true;
+       } else {
+         this.router.navigate(['/login']);
+         return false;
+       }
+     }
+   }
+
+2. **Protección de Rutas**:
+   - Se configuraron las rutas en el módulo de rutas (AppRoutingModule) para usar el Guard. Las rutas que requieren autenticación fueron protegidas asignando el Guard a su propiedad `canActivate`.
+
+
+   ```typescript
+   import { NgModule } from '@angular/core';
+   import { RouterModule, Routes } from '@angular/router';
+   import { AuthGuard } from './auth.guard';
+   import { UserComponent } from './user/user.component';
+   import { LoginComponent } from './login/login.component';
+
+   const routes: Routes = [
+     { path: 'user', component: UserComponent, canActivate: [AuthGuard] },
+     { path: 'login', component: LoginComponent },
+     { path: '', redirectTo: '/login', pathMatch: 'full' }
+   ];
+
+   @NgModule({
+     imports: [RouterModule.forRoot(routes)],
+     exports: [RouterModule]
+   })
+   export class AppRoutingModule { }
+
+3. **Proceso de Autenticación**:
+   - El `AuthService` es responsable de manejar la lógica de autenticación. Este servicio verifica si el usuario está autenticado, generalmente comprobando un token almacenado en el localStorage o sessionStorage.
+
+
+   ```typescript
+   import { Injectable } from '@angular/core';
+
+   @Injectable({
+     providedIn: 'root'
+   })
+   export class AuthService {
+
+     constructor() {}
+
+     isAuthenticated(): boolean {
+       // Lógica para verificar si el usuario está autenticado
+       return !!localStorage.getItem('token');
+     }
+
+     login(username: string, password: string): void {
+       // Lógica de autenticación y almacenamiento del token
+       localStorage.setItem('token', 'your-token');
+     }
+
+     logout(): void {
+       localStorage.removeItem('token');
+     }
+   }
+
+Con esta configuración, nos aseguramos de que solo los usuarios autenticados puedan acceder a las vistas protegidas, como "Mi cuenta", redirigiendo a los usuarios no autenticados al formulario de login. Esto proporciona una capa de seguridad en la interfaz de usuario de nuestra aplicación.
+
+
 # API Endpoints
 
 #### Se implementó la autenticación básica (Basic Authentication) en Django para proteger los endpoints de la API.
