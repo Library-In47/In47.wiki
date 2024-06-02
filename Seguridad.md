@@ -131,3 +131,58 @@ Con esta configuración, garantizamos que solo los usuarios autenticados puedan 
 
 #### Se implementó la librería BCrypt en Java para hashing de passwords.
 Actualmente la aplicación guarda las contraseñas de cada usuario aplicando un algoritmo de cifrado Blowfish que genera un hash. De esta manera, las contraseñas no son guardadas en texto plano y por más que un administrador con permisos tenga acceso a estos datos, no podrá conocer dichas claves originales.
+
+La implementación se realizó de la siguiente manera:
+
+1. **Dependencia de BCrypt**:
+   - Se añadió la dependencia de BCrypt en el archivo de configuración de dependencias (por ejemplo, `pom.xml` para proyectos Maven).
+
+   ```xml
+   <dependency>
+       <groupId>org.mindrot</groupId>
+       <artifactId>jbcrypt</artifactId>
+       <version>0.4</version>
+   </dependency>
+
+2. **Hashing de Contraseñas**:
+   - En el servicio de gestión de usuarios, se utilizó BCrypt para hashear las contraseñas antes de guardarlas en la base de datos. 
+
+   ```java
+   import org.mindrot.jbcrypt.BCrypt;
+
+   public class UserService {
+
+       public String hashPassword(String plainPassword) {
+           return BCrypt.hashpw(plainPassword, BCrypt.gensalt());
+       }
+
+       public boolean checkPassword(String plainPassword, String hashedPassword) {
+           return BCrypt.checkpw(plainPassword, hashedPassword);
+       }
+   }
+Este código muestra cómo se utiliza la librería BCrypt para hashear las contraseñas antes de almacenarlas en la base de datos, y también cómo verificar si una contraseña ingresada por el usuario coincide con el hash almacenado.
+
+3. **Almacenamiento Seguro**:
+   - Cuando un usuario registra una nueva contraseña, esta es hasheada utilizando BCrypt y solo el hash resultante es almacenado en la base de datos.
+
+   ```java
+   public void registerUser(String username, String plainPassword) {
+       String hashedPassword = hashPassword(plainPassword);
+       // Lógica para almacenar el usuario con la contraseña hasheada
+   }
+Este fragmento de código muestra cómo se utiliza BCrypt para hashear la contraseña antes de almacenarla en la base de datos. Solo se guarda el hash resultante, lo que garantiza que las contraseñas de los usuarios estén protegidas adecuadamente.
+
+4. **Verificación de Contraseñas**:
+   - Durante el proceso de autenticación, se compara la contraseña ingresada por el usuario con el hash almacenado en la base de datos utilizando el método `checkPassword`.
+
+   ```java
+   public boolean authenticateUser(String username, String plainPassword) {
+       // Lógica para obtener el hash almacenado de la base de datos
+       String storedHash = getStoredHashForUser(username);
+       return checkPassword(plainPassword, storedHash);
+   }
+
+Este fragmento de código muestra cómo se verifica la contraseña ingresada por el usuario durante el proceso de autenticación. Se obtiene el hash almacenado en la base de datos para el usuario correspondiente y se compara con el hash de la contraseña ingresada utilizando el método `checkPassword` de BCrypt. Si coinciden, la autenticación es exitosa.
+
+
+Con esta implementación, garantizamos que las contraseñas de los usuarios estén protegidas mediante hashing, dificultando que sean descubiertas en caso de un acceso no autorizado a la base de datos. Esto añade una capa importante de seguridad a nuestra aplicación.
