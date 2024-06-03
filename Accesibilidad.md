@@ -20,6 +20,8 @@
 
 8. **Diseñamos formularios a una columna, con etiquetas, y con campos obligatorios y mensajes de error claros.**
 
+9. **Diseñamos formularios con etiquetas, campos obligatorios y errores indicados de forma clara.**
+
 ## Malas Prácticas
 
 ### Qué evitamos al diseñar y desarrollar webs y contenidos accesibles:
@@ -32,10 +34,7 @@
 
 4. **No diseñamos forzando el uso de sólo el mouse o sólo la pantalla táctil.**
 
-5. **Desarrollamos con HTML semántico y evitamos referencias visuales o de posición en la pantalla.**
-
 6. **Evitamos redactar vínculos, títulos y botones poco informativos.**
 
 7. **No utilizamos imágenes, audios o videos sin descripción textual.**
 
-8. **Diseñamos formularios con etiquetas, campos obligatorios y errores indicados de forma clara.**
