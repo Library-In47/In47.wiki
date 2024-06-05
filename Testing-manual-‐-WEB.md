@@ -30,7 +30,7 @@ Utilizamos un navegador web cualquiera, preferentemente Chrome o Edge.
 | 5      | Detalles del pago | Iniciar el proceso de pago desde el carrito. Ingresar la información de envío y facturación. Seleccionar el método de pago y completar los detalles. | Se realiza el proceso de pago sin problemas. Se recibe una confirmación de la orden. | NC |
 | 6      | Gestión de Métodos de Pago | Navegar a la sección métodos de pago. Agregar un nuevo método de pago. Editar los detalles de un método de pago existente. | Los usuarios pueden gestionar sus métodos de pago correctamente. | NC |
 
-#### Escenarios de Prueba 2 - **Panel administrador**
+#### Escenarios de Prueba 3 - **Panel administrador**
 
 | Número | Escenario                              | Acción                                                                                           | Resultado Esperado                                             | Mensaje de Error                                 |
 |--------|----------------------------------------|--------------------------------------------------------------------------------------------------|----------------------------------------------------------------|--------------------------------------------------|
@@ -39,7 +39,7 @@ Utilizamos un navegador web cualquiera, preferentemente Chrome o Edge.
 | 3      | Publicación de Contenido                          | Acceder a la sección de gestión de contenido. Crear una nueva publicación o página. | Los administradores pueden crear contenido y se reflejan correctamente en el sitio web. | NC |
 
 
-#### Escenarios de Prueba 3 - **Buscador de libros**
+#### Escenarios de Prueba 4 - **Buscador de libros**
 | Número | Escenario                              | Acción                                                                                           | Resultado Esperado                                             | Resultado                                 |
 |--------|----------------------------------------|--------------------------------------------------------------------------------------------------|----------------------------------------------------------------|--------------------------------------------------|
 | 1      | Búsqueda por Título       | Ingresar  "Cien años de soledad" en el buscador                                                                 | Muestra libros que coinciden con cuento                                       | Muestra el libro "Cien años de soledad" |
