@@ -11,4 +11,6 @@ _Somos un grupo de estudiantes de la Tecnicatura en Desarrollo Web y Aplicacione
 * [Testing manual MOBILE](https://github.com/Library-In47/In47/wiki/Testing-manual-%E2%80%90-Mobile)
 * [Testing manual WEB](https://github.com/Library-In47/In47/wiki/Testing-manual-%E2%80%90-WEB)
 
+* [Link Video de presentación Youtube](https://youtu.be/Ys4BH2OMm5Q?si=pRWpOdWdC4NcnBFs)
+* [Link Video de presentación Drive](https://drive.google.com/file/d/1m6W1lEC-UCcBRcbCLd99h9iUtOWTiGL4/view)
 
